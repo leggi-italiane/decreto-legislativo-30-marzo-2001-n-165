@@ -48,6 +48,7 @@
 - [art. 39](art-039.md)
 - [Titolo III · CONTRATTAZIONE COLLETTIVA E RAPPRESENTATIVITA' SINDACALE](altro/chp_VI.md)
 - [art. 40](art-040.md)
+- [Art. 40-bis. · (Compatibilita' della spesa in materia di contrattazione integrativa).](art-040-bis.md)
 - [art. 41](art-041.md)
 - [art. 42](art-042.md)
 - [art. 43](art-043.md)
