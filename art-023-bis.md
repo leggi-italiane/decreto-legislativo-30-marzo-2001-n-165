@@ -18,7 +18,9 @@ b) il personale intende svolgere attivita' in organismi e imprese private che, p
 
 6. Il dirigente non puo', nei successivi due anni, ricoprire incarichi che comportino l'esercizio delle funzioni individuate alla lettera a) del comma 5.
 
-7. Sulla base di appositi protocolli di intesa tra le parti, le amministrazioni di cui all'articolo 1, comma 2, possono disporre, per singoli progetti di interesse specifico dell'amministrazione e con il consenso dell'interessato, l'assegnazione temporanea di personale presso imprese private. I protocolli disciplinano le funzioni, le modalita' di inserimento e l'eventuale attribuzione di un compenso aggiuntivo, da porre a carico delle imprese destinatarie.
+7. Sulla base di appositi protocolli di intesa tra le parti, le amministrazioni di cui all'articolo 1, comma 2, possono disporre, per singoli progetti di interesse specifico dell'amministrazione e con il consenso dell'interessato, l'assegnazione temporanea di personale presso altre pubbliche amministrazioni o imprese private.
+
+I protocolli disciplinano le funzioni, le modalita' di inserimento, l'onere per la corresponsione del trattamento economico da porre a carico delle imprese destinatarie. Nel caso di assegnazione temporanea presso imprese private i predetti protocolli possono prevedere l'eventuale attribuzione di un compenso aggiuntivo, con oneri a carico delle imprese medesime.
 
 8. Il servizio prestato dai dipendenti durante il periodo di assegnazione temporanea di cui al comma 7 costituisce titolo valutabile ai fini della progressione di carriera.
 

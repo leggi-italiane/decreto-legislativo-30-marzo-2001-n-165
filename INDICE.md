@@ -44,7 +44,7 @@
 - [art. 32](art-032.md)
 - [art. 33](art-033.md)
 - [art. 34](art-034.md)
-- [Art. 34-bis. · (Disposizioni in materia di mobilita' del personale).](art-034-bis.md)
+- [Art. 34-bis. · Disposizioni in materia di mobilita' del personale](art-034-bis.md)
 - [art. 35](art-035.md)
 - [art. 36](art-036.md)
 - [art. 37](art-037.md)
