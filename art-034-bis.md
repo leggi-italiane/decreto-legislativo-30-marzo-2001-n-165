@@ -1,0 +1,11 @@
+## Art. 34-bis. · (Disposizioni in materia di mobilita' del personale).
+
+1. Le amministrazioni pubbliche di cui all'articolo 1, comma 2,con esclusione delle amministrazioni previste dall'articolo 3, comma 1, ivi compreso il Corpo nazionale dei vigili del fuoco, prima di avviare le procedure di assunzione di personale, sono tenute a comunicare ai soggetti di cui all'articolo 34, commi 2 e 3, l'area, il livello e la sede di destinazione per i quali si intende bandire il concorso nonche', se necessario, le funzioni e le eventuali specifiche idoneita' richieste.
+
+2. La Presidenza del Consiglio dei ministri - Dipartimento della funzione pubblica, di concerto con il Ministero dell'economia e delle finanze e le strutture regionali e provinciali di cui all'articolo 34, comma 3, provvedono, entro quindici giorni dalla comunicazione, ad assegnare il personale collocato in disponibilita' ai sensi degli articoli 33 e 34, ovvero interessato ai processi di mobilita' previsti dalle leggi e dai contratti collettivi. Le predette strutture regionali e provinciali, accertata l'assenza negli appositi elenchi di personale da assegnare alle amministrazioni che intendono bandire il concorso, comunicano tempestivamente alla Presidenza del Consiglio dei ministri - Dipartimento della funzione pubblica, le informazioni inviate dalle stesse amministrazioni. Entro quindici giorni dal ricevimento della predetta comunicazione, la Presidenza del Consiglio dei ministri - Dipartimento della funzione pubblica, di concerto con il Ministero dell'economia e delle finanze, provvede ad assegnare alle amministrazioni che intendono bandire il concorso il personale inserito nell'elenco previsto dall'articolo 34, comma 2, nonche' collocato in disponibilita' in forza di specifiche disposizioni normative.
+
+3. Le amministrazioni possono provvedere a organizzare percorsi di qualificazione del personale assegnato ai sensi del comma 2.
+
+4. Le amministrazioni, decorsi due mesi dalla comunicazione di cui al comma 1, possono procedere all'avvio della procedura concorsuale per le posizioni per le quali non sia intervenuta l'assegnazione di personale ai sensi del comma 2.
+
+5. Le assunzioni effettuate in violazione del presente articolo sono nulle di diritto. Restano ferme le disposizioni previste dall'articolo 39 della legge 27 dicembre 1997, n. 449, e successive modificazioni
