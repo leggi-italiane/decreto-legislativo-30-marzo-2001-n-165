@@ -23,7 +23,7 @@
 - [art. 15](art-015.md)
 - [art. 16](art-016.md)
 - [art. 17](art-017.md)
-- [Art. 17-bis. · (Vicedirigenza)](art-017-bis.md)
+- [Art. 17-bis. · Vicedirigenza](art-017-bis.md)
 - [art. 18](art-018.md)
 - [art. 19](art-019.md)
 - [art. 20](art-020.md)
