@@ -9,6 +9,7 @@
 - [art. 4](art-004.md)
 - [art. 5](art-005.md)
 - [art. 6](art-006.md)
+- [art. 6-bis](art-006-bis.md)
 - [art. 7](art-007.md)
 - [Art. 7-bis. · (Formazione del personale).](art-007-bis.md)
 - [Articolo 8 · (Costo del lavoro, risorse finanziarie e controlli (Art. 9 del d.lgs n.29 del 1993)](art-008.md)
