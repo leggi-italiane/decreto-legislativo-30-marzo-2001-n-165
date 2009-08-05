@@ -47,7 +47,7 @@
 - [art. 34](art-034.md)
 - [Art. 34-bis. · Disposizioni in materia di mobilita' del personale](art-034-bis.md)
 - [art. 35](art-035.md)
-- [Art. 36. · (Utilizzo di contratti di lavoro flessibile).](art-036.md)
+- [Art. 36. · Utilizzo di contratti di lavoro flessibile](art-036.md)
 - [art. 37](art-037.md)
 - [art. 38](art-038.md)
 - [art. 39](art-039.md)
