@@ -92,8 +92,6 @@
 - [art. 63](art-063.md)
 - [Art. 63-bis. · (Intervento dell'ARAN nelle controversie relative ai rapporti di lavoro).](art-063-bis.md)
 - [art. 64](art-064.md)
-- [art. 65](art-065.md)
-- [art. 66](art-066.md)
 - [Titolo VII · DISPOSIZIONI DIVERSE E NORME TRANSITORIE FINALI Capo I Disposizioni diverse](altro/chp_X.md)
 - [art. 67](art-067.md)
 - [Articolo 68 · Aspettativa per mandato parlamentare (Art.71, commi da 1 a 3 e 5 del d.lgs n.29 del 1993)](art-068.md)
