@@ -8,6 +8,12 @@
 
 4. L'inosservanza degli obblighi di trasmissione per via telematica della certificazione medica concernente assenze di lavoratori per malattia di cui al comma 2 costituisce illecito disciplinare e, in caso di reiterazione, comporta l'applicazione della sanzione del licenziamento ovvero, per i medici in rapporto convenzionale con le aziende sanitarie locali, della decadenza dalla convenzione, in modo inderogabile dai contratti o accordi collettivi.
 
-5. L'Amministrazione dispone il controllo in ordine alla sussistenza della malattia del dipendente anche nel caso di assenza di un solo giorno, tenuto conto delle esigenze funzionali e organizzative. Le fasce orarie di reperibilita' del lavoratore, entro le quali devono essere effettuate le visite mediche di controllo, sono stabilite con decreto del Ministro per la pubblica amministrazione e l'innovazione.
+5. Le pubbliche amministrazioni dispongono per il controllo sulle assenze per malattia dei dipendenti valutando la condotta complessiva del dipendente e gli oneri connessi all'effettuazione della visita, tenendo conto dell'esigenza di contrastare e prevenire l'assenteismo.
+
+Il controllo e' in ogni caso richiesto sin dal primo giorno quando l'assenza si verifica nelle giornate precedenti o successive a quelle non lavorative.
+
+5-bis. Le fasce orarie di reperibilita' entro le quali devono essere effettuate le visite di controllo e il regime delle esenzioni dalla reperibilita' sono stabiliti con decreto del Ministro per la pubblica amministrazione e l'innovazione. Qualora il dipendente debba allontanarsi dall'indirizzo comunicato durante le fasce di reperibilita' per effettuare visite mediche, prestazioni o accertamenti specialistici o per altri giustificati motivi, che devono essere, a richiesta, documentati, e' tenuto a darne preventiva comunicazione all'amministrazione.
+
+5-ter. Nel caso in cui l'assenza per malattia abbia luogo per l'espletamento di visite, terapie, prestazioni specialistiche od esami diagnostici l'assenza e' giustificata mediante la presentazione di attestazione rilasciata dal medico o dalla struttura, anche privati, che hanno svolto la visita o la prestazione.
 
 6. Il responsabile della struttura in cui il dipendente lavora nonche' il dirigente eventualmente preposto all'amministrazione generale del personale, secondo le rispettive competenze, curano l'osservanza delle disposizioni del presente articolo, in particolare al fine di prevenire o contrastare, nell'interesse della funzionalita' dell'ufficio, le condotte assenteistiche. Si applicano, al riguardo, le disposizioni degli articoli 21 e 55-sexies, comma 3.
