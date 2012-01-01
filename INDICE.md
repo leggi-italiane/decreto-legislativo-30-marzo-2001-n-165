@@ -45,7 +45,7 @@
 - [art. 30](art-030.md)
 - [art. 31](art-031.md)
 - [art. 32](art-032.md)
-- [art. 33](art-033.md)
+- [Articolo 33 · (Eccedenze di personale e mobilita' collettiva)](art-033.md)
 - [art. 34](art-034.md)
 - [Art. 34-bis. · Disposizioni in materia di mobilita' del personale](art-034-bis.md)
 - [art. 35](art-035.md)
