@@ -67,6 +67,7 @@
 - [art. 48](art-048.md)
 - [Articolo 49 · (Interpretazione autentica dei contratti collettivi).](art-049.md)
 - [art. 50](art-050.md)
+- [art. 50-bis](art-050-bis.md)
 - [Titolo IV · RAPPORTO Dl LAVORO](altro/chp_VII.md)
 - [Articolo 51 · Disciplina del rapporto di lavoro (Art.55 del d.lgs n.29 del 1993)](art-051.md)
 - [art. 52](art-052.md)
