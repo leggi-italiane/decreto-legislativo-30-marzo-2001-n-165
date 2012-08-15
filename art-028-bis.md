@@ -1,4 +1,4 @@
-## Art. 28-bis. · (Accesso alla qualifica di dirigente della prima fascia).
+## Art. 28-bis. · (Accesso alla qualifica di dirigente della prima fascia)
 
 1. Fermo restando quanto previsto dall'articolo 19, comma 4, l'accesso alla qualifica di dirigente di prima fascia nelle amministrazioni statali, anche ad ordinamento autonomo, e negli enti pubblici non economici avviene, per il cinquanta per cento dei posti, calcolati con riferimento a quelli che si rendono disponibili ogni anno per la cessazione dal servizio dei soggetti incaricati, tramite concorso pubblico per titoli ed esami indetto dalle singole amministrazioni, sulla base di criteri generali stabiliti con decreto del Presidente del Consiglio dei Ministri, previo parere della Scuola superiore della pubblica amministrazione.
 
