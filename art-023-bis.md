@@ -22,4 +22,4 @@ b) il personale intende svolgere attivita' in organismi e imprese private che, p
 
 9. Le disposizioni del presente articolo non trovano comunque applicazione nei confronti del personale militare e delle Forze di polizia, nonche' del Corpo nazionale dei vigili del fuoco.
 
-10. Con regolamento da emanare ai sensi dell'articolo 17, comma 1, della legge 23 agosto 1988, n. 400, sono individuati i soggetti privati e gli organismi internazionali di cui al comma 1 e sono definite le modalita' e le procedure attuative del presente articolo.
+10. COMMA ABROGATO DAL D.L. 31 AGOSTO 2013, N. 101, CONVERTITO CON MODIFICAZIONI DALLA L. 30 OTTOBRE 2013, N. 125.
