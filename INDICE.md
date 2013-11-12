@@ -37,7 +37,7 @@
 - [Sezione II · Accesso alla dirigenza e riordino della Scuola superiore della pubblica amministrazione](altro/chp_IV.md)
 - [Art. 28. · Accesso alla qualifica di dirigente della seconda fascia](art-028.md)
 - [Art. 28-bis. · (Accesso alla qualifica di dirigente della prima fascia)](art-028-bis.md)
-- [art. 29](art-029.md)
+- [Art. 29. · Reclutamento dei dirigenti scolastici](art-029.md)
 - [Capo III · Uffici, piante organiche, mobilita' e accessi](altro/chp_V.md)
 - [Art. 29-bis. · (Mobilita' intercompartimentale).](art-029-bis.md)
 - [art. 30](art-030.md)
