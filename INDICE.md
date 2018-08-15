@@ -53,7 +53,7 @@
 - [art. 37](art-037.md)
 - [art. 38](art-038.md)
 - [art. 39](art-039.md)
-- [Articolo 39-bis · (Consulta nazionale per l'integrazione in ambiente di lavoro delle persone con disabilita').](art-039-bis.md)
+- [Articolo 39-bis · (Consulta nazionale per l'integrazione in ambiente di lavoro delle persone con disabilita')](art-039-bis.md)
 - [Articolo 39-ter · (Responsabile dei processi di inserimento delle persone con disabilita').](art-039-ter.md)
 - [Articolo 39-quater · (Monitoraggio sull'applicazione della legge 12 marzo 1999, n. 68).](art-039-quater.md)
 - [Titolo III · CONTRATTAZIONE COLLETTIVA E RAPPRESENTATIVITA' SINDACALE](altro/chp_VI.md)
