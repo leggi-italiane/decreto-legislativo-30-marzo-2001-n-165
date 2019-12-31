@@ -1,7 +1,5 @@
 ## Art. 60-bis. · (Istituzione e attivita' del Nucleo della Concretezza)
 
-.
-
 1. Ferme le competenze dell'Ispettorato di cui all'articolo 60, comma 6, e dell'Unita' per la semplificazione e la qualita' della regolazione di cui all'articolo 1, comma 22-bis, del decreto-legge 18 maggio 2006, n. 181, convertito, con modificazioni, dalla legge 17 luglio 2006, n. 233, e' istituito, presso il Dipartimento della funzione pubblica della Presidenza del Consiglio dei ministri, il Nucleo delle azioni concrete di miglioramento dell'efficienza amministrativa, denominato "Nucleo della Concretezza".
 
 2. Con decreto del Ministro per la pubblica amministrazione, di concerto con il Ministro dell'interno, previa intesa in sede di Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281, per la parte relativa alle azioni da effettuare nelle regioni, negli enti strumentali regionali, negli enti del Servizio sanitario regionale e negli enti locali, e' approvato il Piano triennale delle azioni concrete per l'efficienza delle pubbliche amministrazioni, predisposto annualmente dal Dipartimento della funzione pubblica della Presidenza del Consiglio dei ministri.
@@ -10,7 +8,7 @@ Il Piano contiene:
 
 a) le azioni dirette a garantire la corretta applicazione delle disposizioni in materia di organizzazione, funzionamento, trasparenza e digitalizzazione delle pubbliche amministrazioni e la conformita' dell'attivita' amministrativa ai principi di imparzialita' e buon andamento;
 
-b) le azioni dirette a implementare l'efficienza delle pubbliche amministrazioni, con indicazione dei tempi per la realizzazione delle azioni correttive;
+b) le tipologie di azioni dirette a implementare l'efficienza delle pubbliche amministrazioni, anche con riferimento all'impiego delle risorse dei fondi strutturali e di investimento europei;
 
 c) l'indicazione delle modalita' di svolgimento delle attivita' del Nucleo della Concretezza nei confronti delle regioni, degli enti strumentali regionali, degli enti del Servizio sanitario regionale e degli enti locali.
 
