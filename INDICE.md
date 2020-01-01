@@ -8,7 +8,7 @@
 - [art. 3](art-003.md)
 - [art. 4](art-004.md)
 - [art. 5](art-005.md)
-- [Art. 6.](art-006.md)
+- [art. 6](art-006.md)
 - [art. 6-bis](art-006-bis.md)
 - [Art. 6-ter. · (Linee di indirizzo per la pianificazione dei fabbisogni di personale).](art-006-ter.md)
 - [art. 7](art-007.md)
