@@ -8,7 +8,7 @@ Il Piano contiene:
 
 a) le azioni dirette a garantire la corretta applicazione delle disposizioni in materia di organizzazione, funzionamento, trasparenza e digitalizzazione delle pubbliche amministrazioni e la conformita' dell'attivita' amministrativa ai principi di imparzialita' e buon andamento;
 
-b) le tipologie di azioni dirette a implementare l'efficienza delle pubbliche amministrazioni, anche con riferimento all'impiego delle risorse dei fondi strutturali e di investimento europei;
+b) le tipologie di azioni dirette a incrementare l'efficienza delle pubbliche amministrazioni, anche con riferimento all'impiego delle risorse dei fondi strutturali e di investimento europei;
 
 c) l'indicazione delle modalita' di svolgimento delle attivita' del Nucleo della Concretezza nei confronti delle regioni, degli enti strumentali regionali, degli enti del Servizio sanitario regionale e degli enti locali.
 
