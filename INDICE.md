@@ -47,7 +47,7 @@
 - [Articolo 33 · (Eccedenze di personale e mobilita' collettiva)](art-033.md)
 - [art. 34](art-034.md)
 - [Art. 34-bis. · Disposizioni in materia di mobilita' del personale](art-034-bis.md)
-- [Art. 34-ter. · (Anagrafe dei dipendenti della pubblica amministrazione).](art-034-ter.md)
+- [Art. 34-ter. · (Anagrafe dei dipendenti della pubblica amministrazione)](art-034-ter.md)
 - [art. 35](art-035.md)
 - [art. 35-bis](art-035-bis.md)
 - [Art. 36. · Personale a tempo determinato o assunto con forme di lavoro flessibile](art-036.md)
