@@ -1,6 +1,6 @@
-## Art. 6-ter. · (Linee di indirizzo per la pianificazione dei fabbisogni di personale).
+## Art. 6-ter. · Linee di indirizzo per la pianificazione dei fabbisogni di personale).
 
-1. Con decreti di natura non regolamentare adottati dal Ministro per la semplificazione e la pubblica amministrazione di concerto con il Ministro dell'economia e delle finanze, sono definite, nel rispetto degli equilibri di finanza pubblica, linee di indirizzo per orientare le amministrazioni pubbliche nella predisposizione dei rispettivi piani dei fabbisogni di personale ai sensi dell'articolo 6, comma 2, anche con riferimento a fabbisogni prioritari o emergenti di nuove figure e competenze professionali.
+1. Con decreti di natura non regolamentare adottati dal Ministro per ... la pubblica amministrazione di concerto con il Ministro dell'economia e delle finanze, sono definite, nel rispetto degli equilibri di finanza pubblica, linee di indirizzo per orientare le amministrazioni pubbliche nella predisposizione dei rispettivi piani dei fabbisogni di personale ai sensi dell'articolo 6, comma 2, anche con riferimento a fabbisogni prioritari o emergenti e alla definizione dei nuovi profili professionali individuati dalla contrattazione collettiva, con particolare riguardo all'insieme di conoscenze, competenze, capacita' del personale da assumere anche per sostenere la transizione digitale ed ecologica della pubblica amministrazione.
 
 2. Le linee di indirizzo di cui al comma 1 sono definite anche sulla base delle informazioni rese disponibili dal sistema informativo del personale del Ministero dell'economia e delle finanze - Dipartimento della Ragioneria generale dello Stato, di cui all'articolo 60.
 
