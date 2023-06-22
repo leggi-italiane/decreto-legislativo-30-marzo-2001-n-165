@@ -49,6 +49,7 @@
 - [Art. 34-bis. · Disposizioni in materia di mobilita' del personale](art-034-bis.md)
 - [Art. 34-ter. · (Anagrafe dei dipendenti della pubblica amministrazione)](art-034-ter.md)
 - [art. 35](art-035.md)
+- [Art. 35.1. · (Concorsi su base territoriale).](art-035.1.md)
 - [art. 35-bis](art-035-bis.md)
 - [Art. 35-ter. · (Portale unico del reclutamento)](art-035-ter.md)
 - [Art. 35-quater. · (Procedimento per l'assunzione del personale non dirigenziale)](art-035-quater.md)
