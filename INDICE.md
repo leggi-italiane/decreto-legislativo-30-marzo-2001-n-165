@@ -80,7 +80,6 @@
 - [art. 52](art-052.md)
 - [art. 53](art-053.md)
 - [Art. 54. · (Codice di comportamento).](art-054.md)
-- [Art. 54-bis. · (Tutela del dipendente pubblico che segnala illeciti).](art-054-bis.md)
 - [Articolo 55 · (Responsabilita', infrazioni e sanzioni, procedure conciliative).](art-055.md)
 - [Art. 55-bis. · (Forme e termini del procedimento disciplinare).](art-055-bis.md)
 - [Art. 55-ter. · (Rapporti fra procedimento disciplinare e procedimento penale).](art-055-ter.md)
