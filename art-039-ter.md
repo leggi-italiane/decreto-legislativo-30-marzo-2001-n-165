@@ -1,6 +1,8 @@
-## Articolo 39-ter · (Responsabile dei processi di inserimento delle persone con disabilita').
+## Articolo 39-ter · (Responsabile dei processi di inserimento delle persone con disabilita')
 
-1. Al fine di garantire un'efficace integrazione nell'ambiente di lavoro delle persone con disabilita', le amministrazioni pubbliche con piu' di 200 dipendenti, senza nuovi o maggiori oneri per la finanza pubblica e nell'ambito delle risorse umane, finanziarie e strumentali disponibili a legislazione vigente, nominano un responsabile dei processi di inserimento.
+1. Al fine di dare attuazione all'articolo 7, comma 1, e garantire un'efficace integrazione nell'ambiente di lavoro delle persone con disabilita', le amministrazioni pubbliche ..., senza nuovi o maggiori oneri per la finanza pubblica e nell'ambito delle risorse umane, finanziarie e strumentali disponibili a legislazione vigente, nominano un responsabile dei processi di inserimento in ambiente di lavoro delle persone con disabilita' individuato nell'ambito del personale in servizio.
+
+1-bis. Il responsabile di cui al comma 1 e' individuato tra i dirigenti di ruolo ovvero tra gli altri dipendenti ed e' scelto prioritariamente tra coloro i quali abbiano esperienza sui temi dell'inclusione sociale e dell'accessibilita' delle persone con disabilita' anche comprovata da specifica formazione.
 
 2. Il responsabile dei processi di inserimento svolge le seguenti funzioni:
 
