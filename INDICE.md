@@ -35,7 +35,7 @@
 - [art. 25](art-025.md)
 - [art. 26](art-026.md)
 - [art. 27](art-027.md)
-- [Sezione II · Accesso alla dirigenza e riordino della Scuola superiore della pubblica amministrazione](altro/chp_IV.md)
+- [Sezione II · Accesso alla dirigenza e riordino della Scuola nazionale dell'amministrazione](altro/chp_IV.md)
 - [Art. 28. · Accesso alla qualifica di dirigente della seconda fascia](art-028.md)
 - [Art. 28-bis. · (Accesso alla qualifica di dirigente della prima fascia)](art-028-bis.md)
 - [Art. 29. · Reclutamento dei dirigenti scolastici](art-029.md)
